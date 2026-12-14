@@ -18,6 +18,7 @@
         <Import>.\inc\racemenu</Import>
         <Import>.\inc\nff</Import>
         <Import>.\inc\obody</Import>
+        <Import>.\inc\autts</Import>
     </Imports>
     <Folders>
         <Folder>.\src\Source\Scripts</Folder>

@@ -2,5 +2,6 @@
     "sl_triggersCmdLibBase" : 11000,
     "sl_triggersCmdLibRacemenuNIO" : 10000,
     "sl_triggersCmdLibNFF" : 10000,
-    "sl_triggersCmdLibOBody" : 10000
+    "sl_triggersCmdLibOBody" : 10000,
+    "sl_triggersCmdLibAudioUtilTTS" : 10000
 }
